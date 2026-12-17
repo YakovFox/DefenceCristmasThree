@@ -1,0 +1,27 @@
+[16196:16200:1217/133023.348:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
+[16196:16200:1217/133023.653:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
+[16196:16200:1217/133030.125:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[1240:15032:1217/133030.874:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 5-99D3147A4AF61EB276614812165D889C will be ignored
+[13368:16352:1217/133031.481:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[13368:16368:1217/133031.593:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[13368:16368:1217/133031.594:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[13368:16368:1217/133031.596:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[16196:15900:1217/133032.028:WARNING:browser_info.cc(345)] Returning a speculative frame for [8,5]
+[16196:16200:1217/133032.083:WARNING:browser_info.cc(345)] Returning a speculative frame for [9,5]
+[16196:16200:1217/133032.083:WARNING:browser_info.cc(345)] Returning a speculative frame for [9,5]
+[16196:16200:1217/133032.084:WARNING:browser_info.cc(345)] Returning a speculative frame for [9,5]
+[16196:16200:1217/133032.084:WARNING:browser_info.cc(345)] Returning a speculative frame for [9,5]
+[16196:15900:1217/133032.145:WARNING:browser_info.cc(345)] Returning a speculative frame for [9,5]
+[7084:13940:1217/133032.642:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[7084:2972:1217/133032.764:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[7084:2972:1217/133032.764:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[7084:2972:1217/133032.764:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[7084:13940:1217/133034.639:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[16196:16200:1217/133034.973:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[16196:16200:1217/133040.136:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[16196:16200:1217/133045.243:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[13368:3548:1217/133244.745:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 6-829BE9F297533BEC8F41E042E3282D75 will be ignored
+[5136:272:1217/133246.077:ERROR:shared_image_manager.cc(224)] SharedImageManager::ProduceSkia: Trying to Produce a Skia representation from a non-existent mailbox.
+[5136:272:1217/133246.078:ERROR:shared_image_manager.cc(224)] SharedImageManager::ProduceSkia: Trying to Produce a Skia representation from a non-existent mailbox.
+[16196:16200:1217/141837.959:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[16196:16200:1217/150351.208:WARNING:pref_notifier_impl.cc(41)] Pref observer for media_router.cast_allow_all_ips found at shutdown.
